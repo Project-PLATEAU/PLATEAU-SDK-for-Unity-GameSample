@@ -38,7 +38,7 @@ public class NPCManage : MonoBehaviour
             int n = Random.Range(0, followNPCList.Count);
             NPCController npcController = followNPCList[n].GetComponent<NPCController>();
             //NPCをゴールへ向かう状態に変更する
-            npcController.SetState(NPCController.NPCState.Goal);
+            npcController.SetState(NPCController.NPCState.Stroll);
         }
     }
     //NPCの削除

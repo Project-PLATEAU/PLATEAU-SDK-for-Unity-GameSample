@@ -5,10 +5,11 @@ using StarterAssets;
 
 namespace PLATEAU.Samples
 {
+    /*
     public class Contact : MonoBehaviour
     {
         // パーティクルエフェクト  
-        [SerializeField] private GameObject getItemParticle;    
+        [SerializeField] private GameObject getItemParticle;
         private GameObject getItemParticleInstance;
         private float particleDuration = 2f;
 
@@ -17,7 +18,7 @@ namespace PLATEAU.Samples
         private AudioSource getItemSound;
 
         private GameManage GameManageScript;
-        private GameView GameViewScript; 
+        private GameView GameViewScript;
         private ItemManage ItemManageScript;
         private ActionManager ActionManager;
 
@@ -38,27 +39,28 @@ namespace PLATEAU.Samples
         {
             ActionManager.state = ActionManager.State.Died;
             //一番上の親（GameView）にゲームオーバーを通知
-            GameViewScript.isGameOver = true ; 
+            GameViewScript.isGameOver = true;
         }
         private void OnControllerColliderHit(ControllerColliderHit hit)
         {
-            if(hit.gameObject.CompareTag ("Hint"))
+            if (hit.gameObject.CompareTag("Hint"))
             {
                 //UIManageスクリプトのヒント関数を発動
                 GameManageScript.GetHintItem();
                 // パーティクルエフェクト
-                getItemParticleInstance = Instantiate(getItemParticle,this.gameObject.transform.position,Quaternion.Euler(-90,0,0),this.gameObject.transform);
-                Destroy(getItemParticleInstance,particleDuration);
+                getItemParticleInstance = Instantiate(getItemParticle, this.gameObject.transform.position, Quaternion.Euler(-90, 0, 0), this.gameObject.transform);
+                Destroy(getItemParticleInstance, particleDuration);
                 // サウンドエフェクト
                 getItemSound.Play();
                 //アイテムを削除
-                ItemManageScript.GetItem(hit.gameObject);
+                //ItemManageScript.GetItem(hit.gameObject);
             }
-            if(hit.gameObject.CompareTag("Goal"))
+            if (hit.gameObject.CompareTag("Goal"))
             {
                 //救助する
                 GameManageScript.SelectBuildingAction(hit.transform);
             }
         }
     }
+    */
 }

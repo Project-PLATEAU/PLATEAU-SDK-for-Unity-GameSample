@@ -14,7 +14,7 @@ namespace PLATEAU.Samples
         private bool isInitialiseFinish;
         private string itemName;
         private float generateSpan = 5f;
-        public int countdownMinutes = 3;
+        public int countdownMinutes = 5;
         private float countdownSeconds;
         private Coroutine coloringCoroutine;
         private bool isCoroutine;
