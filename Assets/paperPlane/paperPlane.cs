@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class PaperPlane : MonoBehaviour
 {
+    /*
     private ItemManage itemManage;
     void Start()
     {
@@ -14,7 +15,8 @@ public class PaperPlane : MonoBehaviour
     {
         if(this.transform.position.y < 40)
         {
-            itemManage.GetItem(this.gameObject);
+            //itemManage.GetItem(this.gameObject);
         }
     }
+    */
 }

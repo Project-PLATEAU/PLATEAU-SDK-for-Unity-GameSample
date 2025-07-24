@@ -4,6 +4,13 @@ using UnityEngine;
 
 public class ItemManage : MonoBehaviour
 {
+
+    public void InitializeItem() { }
+    public void GenerateItem() { }
+    public void DestroyItem() { }
+    public void GetItem() { }
+
+    /*
     //生成するアイテム
     [SerializeField, Tooltip("用途アイテム")] private GameObject UsageItem;
     [SerializeField, Tooltip("アイテムマーカー")] private GameObject marker;
@@ -66,4 +73,5 @@ public class ItemManage : MonoBehaviour
             GameObject.Destroy(n.gameObject);
         }
     }
+    */
 }
